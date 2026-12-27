@@ -11,7 +11,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "<h1>My Cloud App - Wrong version</h1><p>Name: Pratima Baral</p><a href='/about'>About</a>"
+    return "<h1>My Cloud App - Version 4</h1><p>Name: Pratima Baral</p><a href='/about'>About</a>"
 
 @app.route("/about")
 def about():
